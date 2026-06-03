@@ -1,0 +1,4 @@
+Variable,Source,Date_Range,N_Obs,Min,Max,Mean,Data_Status
+VIX,CBOE (FRED: VIXCLS),2006-01-02 to 2026-05-06,7430,9.140,82.690,19.403,REAL (FRED API key verified)
+USD,Federal Reserve (FRED: DTWEXBGS),2006-01-02 to 2026-05-06,7430,85.469,130.041,106.278,REAL (FRED API key verified)
+FF,Federal Reserve (FRED: DFF),2006-01-02 to 2026-05-06,7430,0.040,5.410,1.768,REAL (FRED API key verified)

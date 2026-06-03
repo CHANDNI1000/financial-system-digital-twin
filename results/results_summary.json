@@ -1,0 +1,36 @@
+{
+  "paper": "A Financial System Digital Twin for Cross-Market Stress Propagation",
+  "authors": [
+    "Chandni Bhatia",
+    "Harry Vadalkar",
+    "Sunil Bhatia"
+  ],
+  "data_vintage": "January 2000 - December 2024",
+  "n_indices": 17,
+  "macro_data_status": "REAL (FRED API key confirmed; VIX Lehman day = 31.70)",
+  "granger_cache_dates": 6505,
+  "main_results": {
+    "GAT_F1": 0.575,
+    "GAT_AUROC": 0.972,
+    "GAT_Precision": 0.422,
+    "GAT_Recall": 0.905,
+    "DY_F1": 0.045,
+    "DY_AUROC": 0.617,
+    "F1_improvement": "12.9x",
+    "AUROC_improvement": "57.5ppts"
+  },
+  "crisis_backtests": {
+    "GFC_F1": 0.808,
+    "GFC_AUROC": 0.307,
+    "EuroDebt_F1": 0.934,
+    "EuroDebt_AUROC": 0.287,
+    "COVID_F1": 0.908,
+    "COVID_AUROC": 0.987
+  },
+  "ablation": {
+    "original_F1": 0.575,
+    "shuffled_F1": 0.57,
+    "delta_F1": 0.005,
+    "interpretation": "Node features dominant; edge topology marginal"
+  }
+}

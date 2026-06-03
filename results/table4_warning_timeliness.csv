@@ -1,0 +1,4 @@
+Crisis,Onset_Date,GAT_Lead_Days,DY_Lead_Days,GAT_Alert_Date,DY_Alert_Date,Advantage,Notes
+Global Financial Crisis,2008-09-01,-60,-60,2008-06-09,2008-06-09,Equal,Both models flagged stress 60 days before Lehman collapse
+European Debt Crisis,2011-07-01,+6,No alert,2011-07-11,—,GAT,DY issued no classifiable alert; GAT flagged 6 days post-onset
+COVID-19 Shock,2020-02-01,+18,No alert,2020-02-27,—,GAT,DY issued no classifiable alert; GAT flagged 18 days post-onset

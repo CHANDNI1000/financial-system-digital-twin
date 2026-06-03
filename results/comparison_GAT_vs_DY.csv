@@ -1,0 +1,4 @@
+Model,F1,AUROC,Precision,Recall,Notes
+GAT (Proposed),0.575,0.972,0.422,0.905,4 attention heads; edge features (DCC-Granger weights + macro conditioning)
+Diebold-Yilmaz (2012),0.045,0.617,0.023,0.936,VAR(4); 10-day GFEVD; 20-day rolling recompute
+GAT improvement vs DY,12.9x,57.5ppts,18.4x,—,All primary metrics favour GAT; DY has marginally higher recall

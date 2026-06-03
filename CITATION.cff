@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated working paper."
+type: software
+title: "Financial System Digital Twin for Cross-Market Stress Propagation"
+abstract: >
+  A complete Python pipeline implementing a financial system digital twin —
+  a continuously-updating directed network simulation of cross-market stress
+  propagation using DCC-GARCH, rolling Granger causality, and Graph Attention
+  Networks. Achieves AUROC 0.972 vs. 0.617 for the Diebold-Yilmaz baseline
+  across 17 global equity indices (2000-2024).
+authors:
+  - family-names: "Bhatia"
+    given-names: "Chandni"
+    affiliation: "Independent Researcher"
+    city: "Jersey City"
+    country: US
+  - family-names: "Vadalkar"
+    given-names: "Harry"
+    affiliation: "Independent Researcher"
+  - family-names: "Bhatia"
+    given-names: "Sunil"
+    affiliation: "Independent Researcher"
+    city: "Mumbai"
+    country: IN
+date-released: "2026-04-01"
+license: MIT
+repository-code: "https://github.com/chandnibhatia/financial-system-digital-twin"
+keywords:
+  - financial contagion
+  - graph attention networks
+  - digital twin
+  - DCC-GARCH
+  - Granger causality
+  - systemic risk
+  - cross-market stress
+  - macroprudential monitoring
+preferred-citation:
+  type: report
+  title: >
+    A Financial System Digital Twin for Cross-Market Stress Propagation:
+    Real-Time Network Simulation Using Graph Attention Networks
+  authors:
+    - family-names: "Bhatia"
+      given-names: "Chandni"
+    - family-names: "Vadalkar"
+      given-names: "Harry"
+    - family-names: "Bhatia"
+      given-names: "Sunil"
+  year: 2026
+  month: 4
+  institution:
+    name: "SSRN Working Paper"
+  url: "https://ssrn.com/abstract=XXXXXXX"
+  notes: "Update SSRN abstract number once assigned"

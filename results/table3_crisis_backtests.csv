@@ -1,0 +1,5 @@
+Crisis_Episode,Period,F1,AUROC,Precision,Recall,Notes
+Global Financial Crisis,Sep 2008 - Mar 2009,0.808,0.307,0.973,0.443,High precision; lower recall reflects sequential contagion dynamics
+European Debt Crisis,Jul 2011 - Dec 2011,0.934,0.287,0.974,0.908,Highest F1; concentrated stress signal across 17 markets
+COVID-19 Shock,Feb 2020 - May 2020,0.908,0.987,0.844,0.983,Near-simultaneous cross-market stress; highest overall fidelity
+Full test set (reference),Chronological 20% holdout,0.575,0.972,0.422,0.905,Reference benchmark for crisis comparisons

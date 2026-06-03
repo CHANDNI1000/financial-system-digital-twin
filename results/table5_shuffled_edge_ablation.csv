@@ -1,0 +1,4 @@
+Configuration,F1,AUROC,Precision,Recall,Notes
+GAT - Original DCC-Granger directed network,0.575,0.972,0.422,0.905,Full directed network with edge weights
+GAT - Shuffled edges (random assignment),0.570,0.975,0.420,0.888,Mean of 5 random seeds; edges replaced with random weights
+Delta (Original minus Shuffled),+0.005,-0.003,+0.002,+0.017,Marginal: node-level features dominate; edge topology adds incrementally
