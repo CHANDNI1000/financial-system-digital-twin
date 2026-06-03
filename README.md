@@ -75,7 +75,7 @@ Markets covered: S&P 500, FTSE 100, DAX, CAC 40, Nikkei 225, Hang Seng, Shanghai
 ## Installation
 
 ```bash
-git clone https://github.com/chandnibhatia/financial-system-digital-twin.git
+git clone https://github.com/CHANDNI1000/financial-system-digital-twin.git
 cd financial-system-digital-twin
 pip install -r requirements.txt
 ```
